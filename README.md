@@ -7,6 +7,16 @@
 
 Zero-build web console for managing HalluciGuard API access, including Supabase user authentication, hashed API key lifecycle management, monthly quota tracking, and live Python code hallucination validation requests.
 
+<p align="center">
+  <img src="assets/quickstart-demo.svg" alt="HalluciGuard Dashboard Quickstart" width="820">
+</p>
+
+One-line local launch:
+
+```bash
+git clone https://github.com/tranhoangtu-it/halluciguard-dashboard.git && cd halluciguard-dashboard && npx --yes serve .
+```
+
 ## Features
 
 - **User Authentication** — Email/password sign-up and sign-in powered by `@supabase/supabase-js` v2 sessions.
